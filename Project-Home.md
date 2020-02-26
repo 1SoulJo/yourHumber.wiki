@@ -5,9 +5,13 @@
 #### Goriallas
 
 ## Members
-* member 1
-* member 2
-* member 3
+* Sara Xi Chen
+* Oleksandr Petrunyk
+* Hansol Jo
+* Aliaksandr Pashtepa
+* Zhangzhi Wang(George)
+* Adnan Alajroudi
+
 
 # Features
 ## 1. Sign-in / sign-up
