@@ -10,6 +10,13 @@ Goriallas
 * member 2
 * member 3
 
+# Features
+## Sign-in / sign-up
+## Personal Information
+## Course Management
+## Grade Management
+## Tuition
+
 # Overall Structure
 TBD
 
