@@ -2,7 +2,7 @@
 **yourHumber** is a comprehensive student portal system
 
 # Team
-#### Goriallas
+#### Gorillas
 
 ## Members
 * Sara Xi Chen
