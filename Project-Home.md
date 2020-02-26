@@ -11,11 +11,16 @@ Goriallas
 * member 3
 
 # Features
-## Sign-in / sign-up
-## Personal Information
-## Course Management
-## Grade Management
-## Tuition
+## 1. Sign-in / sign-up
+TBD
+## 2. Personal Information
+TBD
+## 3. Course Management
+TBD
+## 4. Grade Management
+TBD
+## 5. Tuition
+TBD
 
 # Overall Structure
 TBD
